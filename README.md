@@ -33,6 +33,12 @@
 
 ---
 
+### Open Source Contributions
+
+- **[`calcom/cal.diy`](https://github.com/calcom/cal.diy)** — [PR #30646](https://github.com/calcom/cal.diy/pull/30646) *(Fixes [#30644](https://github.com/calcom/cal.diy/issues/30644))*: Fixed `deleteMeHandler` so admins can delete accounts using valid legacy passwords, with Vitest unit test coverage for `ADMIN`, `INACTIVE_ADMIN`, `USER`, and 2FA flows.
+
+---
+
 ### Teaching Labs & Open Courseware
 
 - **Advanced Web Technology (AWT):** [`AWT_P2`–`AWT_P7` Templates](https://github.com/tgohil2910?tab=repositories&q=AWT_) · [Async/Await Live Demo](https://tgohil2910.github.io/teachings/awt/even24/async-await.html)
